@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LAST ZONE</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="app">
+<header><div class="brand">LAST<span>ZONE</span></div><div id="connection" class="pill">Connexion…</div></header>
+<main id="menu" class="panel">
+  <p class="eyebrow">SURVIVE · ADAPT · OUTLAST</p><h1>LAST ZONE</h1><p class="sub">Battle royale 3D · Jusqu'à 10 joueurs · PC</p>
+  <label>Pseudo<input id="nickname" maxlength="16" value="Player"></label>
+  <label>Carte<select id="map"><option value="green">Green Island</option><option value="dust">Dust Valley</option><option value="frozen">Frozen Peak</option></select></label>
+  <button id="join">REJOINDRE UNE PARTIE</button><p class="hint">Prototype multijoueur. Les parties sont créées automatiquement.</p>
+  <div class="controls"><b>Commandes</b><span>WASD : bouger</span><span>Souris : regarder</span><span>Clic gauche : lancer une orbe d'énergie</span><span>Espace : saut</span><span>Échap : libérer la souris</span></div>
+</main>
+<div id="hud" hidden><div class="hudtop"><div class="stat"><small>JOUEURS</small><b id="players">1 / 10</b></div><div class="stat"><small>ZONE</small><b id="zone">100%</b></div><div class="stat"><small>ÉTAT</small><b id="state">EN ATTENTE</b></div></div>
+<div class="bars"><div><small>ÉNERGIE VITALE</small><div class="bar"><i id="hp"></i></div></div><div><small>BOUCLIER</small><div class="bar shield"><i id="shield"></i></div></div></div>
+<div id="feed"></div><div id="crosshair">+</div><div id="help">WASD · Souris · Clic · Espace · Échap</div><div id="end" hidden></div></div>
+</div>
+<script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script><script type="module" src="game.js"></script></body></html>
